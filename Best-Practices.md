@@ -1,4 +1,4 @@
-## Official Style guides
+## Official style guides
 |Programming Language|Link to official guide(s) to follow|
 |--------------------|-----------------------------------|
 |Python              |[PEP 8](https://peps.python.org/pep-0008/)|
