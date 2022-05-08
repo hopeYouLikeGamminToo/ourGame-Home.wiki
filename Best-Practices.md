@@ -7,7 +7,9 @@
 |and                 |so on|
 
 ## Git commit messages
+files
+directories
 
-conventions
+## Naming conventions
 
-Tabs
+tabs vs spaces
